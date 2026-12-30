@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "vidsrc",
+  "name": "VIDSRC",
+  "version": "1.0.0",
+  "enabled": true,
+  "priority": 1,
+  "movieUrlTemplate": "https://vsembed.su/embed/{imdb_id}",
+  "seriesUrlTemplate": "https://vsembed.su/embed/tv/{imdb_id}/{season}/{episode}",
+  "customHeaders": {},
+  "overlaySelectors": [
+    "#dontfoid"
+  ],
+  "sandboxPolicy": "allow-scripts allow-same-origin allow-forms allow-presentation",
+  "enableOopifCdp": true,
+  "enableOopifClicks": true,
+  "clickDelaysMs": [1800, 3800, 6200, 9000],
+  "maxClicks": 2,
+  "manifestRegexes": [
+    "\\.m3u8(\\?|#|$)",
+    "\\.mpd(\\?|#|$)"
+  ],
+  "plpMasterRegex": "^/plp/[^/]+/?$",
+  "blockTopLevelOffHost": true,
+  "timeoutSeconds": 18,
+  "qualityGraceMs": 700,
+  "notes": "Handles vsembed.su -> stellarconductornexus.com OOPIF player -> extensionless /plp/<id> HLS master playlist with JPEG-disguised MPEG-TS segments."
+}

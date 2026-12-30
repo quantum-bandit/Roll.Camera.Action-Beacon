@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "vidpro",
+  "name": "VIDPRO",
+  "version": "1.0.0",
+  "enabled": true,
+  "priority": 2,
+  "movieUrlTemplate": "https://vidlink.pro/movie/{tmdb_id}",
+  "seriesUrlTemplate": "https://vidlink.pro/tv/{tmdb_id}/{season}/{episode}",
+  "customHeaders": {},
+  "overlaySelectors": [],
+  "sandboxPolicy": "allow-scripts allow-same-origin allow-forms allow-presentation",
+  "enableOopifCdp": false,
+  "enableOopifClicks": false,
+  "clickDelaysMs": [500, 1200, 2200],
+  "maxClicks": 2,
+  "manifestRegexes": [
+    "\\.m3u8(\\?|#|$)",
+    "\\.mpd(\\?|#|$)"
+  ],
+  "plpMasterRegex": null,
+  "blockTopLevelOffHost": false,
+  "timeoutSeconds": 15,
+  "qualityGraceMs": 700,
+  "notes": "Direct JS fetch/source capture on vidlink.pro. Uses 700ms grace window so higher-quality manifests supersede early 480p candidates."
+}

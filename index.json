@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T16:40:00Z",
+  "sources": [
+    {
+      "id": "vidsrc",
+      "name": "VIDSRC",
+      "file": "sources/vidsrc.json",
+      "version": "1.0.0",
+      "sha256": "178edb9cc93daf727801caa44bb94ff0923753ce1fb8842b2235bc225596336c",
+      "enabled": true,
+      "priority": 1,
+      "minAppVersion": "1.0.0"
+    },
+    {
+      "id": "vidpro",
+      "name": "VIDPRO",
+      "file": "sources/vidpro.json",
+      "version": "1.0.0",
+      "sha256": "c596fa91bbaf0520defaa43b5f94aa39e0b2108b5af71e9d1be046a64107a794",
+      "enabled": true,
+      "priority": 2,
+      "minAppVersion": "1.0.0"
+    }
+  ]
+}
