@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "vidsrc",
   "name": "VIDSRC",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "enabled": true,
   "priority": 1,
   "movieUrlTemplate": "https://vsembed.su/embed/{imdb_id}",
@@ -14,7 +14,7 @@
   "sandboxPolicy": "allow-scripts allow-same-origin allow-forms allow-presentation",
   "enableOopifCdp": true,
   "enableOopifClicks": true,
-  "clickDelaysMs": [1800, 3800, 6200, 9000],
+  "clickDelaysMs": [900, 2200, 4000, 6500],
   "maxClicks": 2,
   "manifestRegexes": [
     "\\.m3u8(\\?|#|$)",

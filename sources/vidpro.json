@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "vidpro",
   "name": "VIDPRO",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "enabled": true,
   "priority": 2,
   "movieUrlTemplate": "https://vidlink.pro/movie/{tmdb_id}",
@@ -21,6 +21,6 @@
   "plpMasterRegex": null,
   "blockTopLevelOffHost": false,
   "timeoutSeconds": 16,
-  "qualityGraceMs": 1500,
-  "notes": "Updated to v1.0.1: vidlink.pro mwVault backend currently serves single-resolution 480p HEVC DASH MPDs (resolutions: ['480']). Extended qualityGraceMs to 1500ms so any higher-res/master HLS manifest supersedes early 480p candidates; player now always exposes the Resolution Selector badge and surfaces multi-resolution sources (like VIDSRC) first."
+  "qualityGraceMs": 0,
+  "notes": "Updated to v1.0.2: vidlink.pro mwVault backend returns single-resolution 480p HEVC DASH MPDs, so qualityGraceMs=0 eliminates the wasted 1.5s wait on every VIDPRO load."
 }
