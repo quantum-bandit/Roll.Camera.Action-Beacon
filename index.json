@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-30T17:03:19Z",
+    "updatedAt":  "2026-12-30T17:03:35Z",
     "sources":  [
                     {
                         "id":  "vidsrc",
@@ -16,7 +16,7 @@
                         "id":  "vidpro",
                         "name":  "VIDPRO",
                         "file":  "sources/vidpro.json",
-                        "version":  "1.0.0",
+                        "version":  "1.0.1",
                         "sha256":  "29f4de6e940447ccadda3fbdd4b9144957480a0b636bcc8fbf498934fa9fb1b8",
                         "enabled":  true,
                         "priority":  2,
